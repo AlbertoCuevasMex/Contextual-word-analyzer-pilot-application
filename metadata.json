@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Contextual Word Analyzer",
+  "description": "Double-click or click words in any pasted paragraph to analyze their context, parts of speech, translations, examples, and grammatical inflection details with AI-powered insights in English or Spanish.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

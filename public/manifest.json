@@ -1,0 +1,18 @@
+{
+  "short_name": "Ez-plain",
+  "name": "Ez-plain - Smart Offline Language Hub",
+  "description": "Double-click or click words to analyze grammatical context, morphological inflections, translations and examples completely offline.",
+  "icons": [
+    {
+      "src": "/icon.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#0f172a",
+  "theme_color": "#10b981",
+  "display": "standalone",
+  "orientation": "portrait"
+}
